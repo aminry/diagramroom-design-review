@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex, nofollow" />
+    <title>DiagramRoom | Editor design review</title>
+    <link rel="stylesheet" href="./review.css" />
+    <script defer src="./review.js"></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#top"
+        ><span class="brand-mark" aria-hidden="true">↗</span> DiagramRoom</a
+      >
+      <nav aria-label="Review sections">
+        <a href="#assistant">Assistant</a><a href="#library">Library</a
+        ><a href="#features">In flight</a><a href="#decisions">Decisions</a>
+      </nav>
+      <button
+        class="button theme-button"
+        id="theme"
+        type="button"
+        aria-label="Switch to dark theme"
+      >
+        Dark
+      </button>
+    </header>
+    <main id="top">
+      <section class="intro" aria-labelledby="title">
+        <div>
+          <p class="context">Editor design review · December 2026</p>
+          <h1 id="title">AI chat and<br />object library.</h1>
+          <p class="lede">
+            Try alternative ways to work with Assistant and reusable objects
+            while keeping the canvas in view. Every example uses a fictional
+            orders system and scripted replies.
+          </p>
+          <a class="button primary" href="#assistant">Try the Assistant</a
+          ><a class="button quiet" href="#library">Explore libraries</a>
+        </div>
+        <div class="intro-art" aria-hidden="true">
+          <div class="intro-canvas">
+            <div class="art-node">Web app</div>
+            <span class="art-line">→</span>
+            <div class="art-node service">API</div>
+            <span class="art-line">→</span>
+            <div class="art-node database">Orders</div>
+            <div class="art-cache">Cache</div>
+          </div>
+          <div class="intro-reply">
+            <span class="spark">✦</span>
+            <div>
+              <strong>Suggested change</strong>
+              <p>Keep frequent reads near the API.</p>
+              <div class="art-confirm">Apply to drawing <span>↗</span></div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <div class="review-note">
+        <strong>How to try it</strong
+        ><span
+          >Compare the working alternatives, expand for a larger canvas, and
+          reset any example. Pick the version you prefer. On a phone the
+          alternatives appear one after another. All interactions stay on this
+          page.</span
+        >
+      </div>
+      <section
+        id="assistant"
+        class="review-section"
+        aria-labelledby="assistant-title"
+      >
+        <div class="section-title">
+          <h2 id="assistant-title">Assistant</h2>
+          <p>
+            Start with context, then make each turn easy to understand and act
+            on.
+          </p>
+        </div>
+        <div id="chat-reviews"></div>
+      </section>
+      <section
+        id="library"
+        class="review-section"
+        aria-labelledby="library-title"
+      >
+        <div class="section-title">
+          <h2 id="library-title">Reusable objects</h2>
+          <p>
+            Find an object, see where it came from, and place it without losing
+            the drawing.
+          </p>
+        </div>
+        <div id="library-reviews"></div>
+      </section>
+      <section
+        id="features"
+        class="review-section"
+        aria-labelledby="features-title"
+      >
+        <div class="section-title">
+          <h2 id="features-title">Features in flight</h2>
+          <p>
+            Small interactive studies of the moments where a new capability
+            could be easier to discover or understand.
+          </p>
+        </div>
+        <div class="feature-grid" id="feature-reviews"></div>
+      </section>
+      <section
+        id="decisions"
+        class="review-section"
+        aria-labelledby="decision-title"
+      >
+        <div class="section-title">
+          <h2 id="decision-title">Your picks</h2>
+          <p>
+            Choose alternatives above. Copy this list into the review discussion
+            when you're ready.
+          </p>
+        </div>
+        <div class="decision-board" id="decision-board"></div>
+        <button class="button primary" id="copy-decisions" type="button">
+          Copy my picks
+        </button>
+        <p class="muted" id="copy-status" role="status"></p>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <span>DiagramRoom · Design review prototype</span
+      ><a href="#top">Back to top ↑</a
+      ><a href="./assets/FONT-LICENSE.txt">Font licenses</a>
+    </footer>
+  </body>
+</html>
