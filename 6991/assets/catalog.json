@@ -1,0 +1,29 @@
+{
+  "packs": [
+    {
+      "id": "service-diagrams",
+      "name": "Service diagrams",
+      "description": "Building blocks for service architecture",
+      "author": "Sample Studio",
+      "license": "MIT",
+      "items": [
+        { "id": "gateway", "name": "API gateway", "art": "gateway" },
+        { "id": "queue", "name": "Message queue", "art": "queue" },
+        { "id": "database", "name": "Database", "art": "database" },
+        { "id": "worker", "name": "Worker", "art": "worker" }
+      ]
+    },
+    {
+      "id": "data-platform",
+      "name": "Data platform",
+      "description": "Storage and processing objects",
+      "author": "Example Collective",
+      "license": "MIT",
+      "items": [
+        { "id": "cache", "name": "Cache", "art": "cache" },
+        { "id": "storage", "name": "Object storage", "art": "database" },
+        { "id": "processor", "name": "Stream processor", "art": "worker" }
+      ]
+    }
+  ]
+}
